@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Salud</string>
+    <string name="splash_tagline">Cuida tu salud, un registro a la vez</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Omitir</string>
+    <string name="onboarding_next">Siguiente</string>
+    <string name="onboarding_start">Comenzar</string>
+    <string name="ob1_title">Bienvenido a App Salud</string>
+    <string name="ob1_desc">Lleva el control de tu presión, oxígeno en sangre y azúcar en un solo lugar.</string>
+    <string name="ob2_title">Registra tus mediciones</string>
+    <string name="ob2_desc">Agrega nuevos registros y edítalos cuando lo necesites.</string>
+    <string name="ob3_title">Tu resumen siempre a la mano</string>
+    <string name="ob3_desc">Consulta tus promedios en el inicio y desliza un registro para eliminarlo.</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Resumen de tus mediciones</string>
+    <string name="home_dashboard">Dashboard</string>
+    <string name="metric_sugar">Promedio de azúcar</string>
+    <string name="metric_pressure">Promedio de presión</string>
+    <string name="metric_oxygen">Promedio de oxígeno en sangre</string>
+    <string name="unit_sugar">mg/dL</string>
+    <string name="unit_pressure">mmHg</string>
+    <string name="unit_oxygen">%</string>
+    <string name="home_view_all">Ver todos los registros</string>
+    <string name="home_add">Agregar</string>
+    <plurals name="records_count">
+        <item quantity="one">%d registro guardado</item>
+        <item quantity="other">%d registros guardados</item>
+    </plurals>
+
+    <!-- Nuevas herramientas de salud -->
+    <string name="health_status_title">Evaluación de signos vitales</string>
+    <string name="extra_tools_title">Herramientas de bienestar</string>
+    <string name="water_tracker_title">Hidratación diaria</string>
+    <string name="water_progress_format">%1$d / 8 vasos de agua hoy</string>
+    <string name="btn_add_water">+1 Vaso</string>
+    <string name="btn_reset">Reiniciar</string>
+    <string name="bmi_title">Índice de Masa Corporal (IMC)</string>
+    <string name="btn_calculate">Calcular</string>
+    <string name="btn_share_report">Compartir reporte médico</string>
+
+    <!-- Bloqueo de Internet -->
+    <string name="no_internet_title">Sin conexión a Internet</string>
+    <string name="no_internet_message">Esta aplicación requiere conexión a internet para funcionar. Conéctate a Wi-Fi o datos móviles para continuar.</string>
+    <string name="internet_restored_title">¡Conexión restablecida!</string>
+    <string name="internet_restored_message">Tu conexión a internet ha vuelto. Presiona Actualizar para continuar usando la aplicación.</string>
+    <string name="btn_refresh_connection">Actualizar</string>
+    <string name="data_refreshed">Datos actualizados correctamente</string>
+
+    <!-- Lista -->
+    <string name="list_title">Registros</string>
+    <string name="list_hint">Toca un registro para editarlo o deslízalo para eliminarlo.</string>
+    <string name="list_empty">Aún no tienes registros.
+Toca “Agregar” para crear el primero.</string>
+    <string name="record_deleted">Registro eliminado</string>
+    <string name="undo">Deshacer</string>
+    <string name="label_pressure">Presión</string>
+    <string name="label_oxygen">Oxígeno</string>
+    <string name="label_sugar">Azúcar</string>
+    <string name="value_pressure">%1$d mmHg</string>
+    <string name="value_oxygen">%1$d %%</string>
+    <string name="value_sugar">%1$d mg/dL</string>
+
+    <!-- Formulario -->
+    <string name="form_add_title">Agregar registro</string>
+    <string name="form_edit_title">Editar registro</string>
+    <string name="hint_pressure">Presión sistólica</string>
+    <string name="hint_oxygen">Oxígeno en sangre</string>
+    <string name="hint_sugar">Azúcar</string>
+    <string name="save">Guardar</string>
+    <string name="saved_ok">Registro guardado</string>
+    <string name="updated_ok">Registro actualizado</string>
+    <string name="error_required">Este campo es obligatorio</string>
+    <string name="error_range">Ingresa un valor entre %1$d y %2$d</string>
+
+    <!-- Nube -->
+    <string name="sync_ok">Sincronizado con la nube</string>
+    <string name="sync_offline">Sin conexión: se sincronizará al reconectar</string>
+    <string name="error_sync">No se pudo guardar en la nube. Revisa tu conexión.</string>
+</resources>

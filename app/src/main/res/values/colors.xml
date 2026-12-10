@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="primary">#0F766E</color>
+    <color name="primary_dark">#115E59</color>
+    <color name="primary_container">#CCFBF1</color>
+    <color name="background">#F3F8F7</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <color name="sugar">#F59E0B</color>
+    <color name="pressure">#E11D48</color>
+    <color name="oxygen">#2563EB</color>
+    <color name="danger">#DC2626</color>
+
+    <color name="dot_inactive">#CBD5E1</color>
+    <color name="splash_start">#0F766E</color>
+    <color name="splash_end">#2DD4BF</color>
+</resources>
